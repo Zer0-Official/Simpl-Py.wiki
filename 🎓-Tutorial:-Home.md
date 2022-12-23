@@ -1,4 +1,3 @@
-# 🎓 Simpl-Py Tutorial: Home
 > The official full tutorial for Simpl-Py
 
 * #### [Start in Order (recommended for beginners)](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Intro)
