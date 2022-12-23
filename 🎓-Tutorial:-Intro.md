@@ -1,4 +1,3 @@
-# 🎓 Tutorial: Intro
 * 1.1 Expectations
 * 1.2 Formatting
 
