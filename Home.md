@@ -1,9 +1,9 @@
 #### Welcome to the Simpl-Py wiki! 👋
 <img src="https://github.com/Zer0-Official/Simpl-Py/raw/main/src/media/Simpl-Py%20TN.png" alt="thumbnail" width="450"/>
 
-### Quick Links: (bottom of every page)
-| *Quick Links:* | Quick Start Guide | [Simpl-Py Tutorial](https://github.com/Zer0-Official/Simpl-Py/wiki/Tutorial-Home) | Library Reference | [What is Simpl-Py](https://github.com/Zer0-Official/Simpl-Py/wiki#simpl-py--simple-pie) |
-| -- | -- | -- | -- | -- |
+#### Quick Links: (@ bottom of every page)
+| Quick Start Guide | [Simpl-Py Tutorial](https://github.com/Zer0-Official/Simpl-Py/wiki/Tutorial-Home) | Library Reference | [What is Simpl-Py](https://github.com/Zer0-Official/Simpl-Py/wiki#simpl-py--simple-pie) |
+| -- | -- | -- | -- |
 
 ***
 
