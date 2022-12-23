@@ -1,5 +1,5 @@
-* 1. Expectations
-* 2. Formatting
+1. Expectations
+2. Formatting
 
 ## 1. Expectations:
 This tutorial was made specifically for the latest version of Simpl-Py. Since Simpl-Py is in early development, large changes may be made. Please consider waiting for `1.0.0-stable` before learning a beta version (current version: `0.8.0-beta`). But, if you are a fast learner like me, please go ahead.
