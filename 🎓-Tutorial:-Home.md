@@ -1,13 +1,13 @@
 # 🎓 Simpl-Py Tutorial: Home
 > The official full tutorial for Simpl-Py
 
-* #### Start in Order (recommended for beginners)
+* #### [Start in Order (recommended for beginners)](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Intro)
 * #### Full Library Reference
 
 <br>
 
 ## Jump to:
-* Intro
+* [Intro](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Intro)
 * Installation and Setup
 * Intro to Simpl-Py Processes
 * Commenting
