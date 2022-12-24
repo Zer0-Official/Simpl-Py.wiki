@@ -1,5 +1,5 @@
-1. [Commands]()
-2. [Handling]()
+1. [Commands](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Intro-to-Simpl-Py-Processes#1-commands)
+2. [Handling](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Intro-to-Simpl-Py-Processes#2-handling)
 
 ## 1. Commands
 Like all programming languages, Simpl-Py takes user input and displays output in the terminal. What makes Simpl-Py different is its interactive feel between the user and the terminal. The terminal almost walks the user through accessing functions. Take the example below:
