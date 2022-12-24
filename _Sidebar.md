@@ -2,4 +2,24 @@
 - [Library Reference](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%93%84-Library-Reference)
 - [Tutorial Home](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Home)
     - [Intro](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Intro)
-    - [Setup](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Installation-and-Setup)
+    - [Installation and Setup](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Installation-and-Setup)
+    - Intro to Simpl-Py Processes
+    - Commenting
+    - Intro to Print Functions
+    - Variables
+    - Print Math Function
+    - Base Functions
+    - Slash Functions
+    - Simpl-Py Handling
+    - Intro to Errors
+    - Advanced Print Functions
+    - Intro to TXT Functions
+    - Intro to Call Numbers
+    - Errors with Developer Mode
+    - Advanced TXT Functions
+    - Advanced Call Numbers
+    - Intro to Modules
+    - Beta Mode
+    - Custom Modules
+    - Advanced Modules
+    - Future and Your Help
