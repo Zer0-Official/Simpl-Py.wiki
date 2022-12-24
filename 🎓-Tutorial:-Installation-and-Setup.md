@@ -38,7 +38,7 @@ This is where we will be programming in Simpl-Py throughout the tutorial.
 2. Open the `Simpl.py` file
 
 #### 🎉 Congrats! You are ready to start programming in Simpl-Py!
-> if you are stuck or are experiencing an error, [open an issue](https://github.com/Zer0-Official/Simpl-Py/issues/new/choose)
+> if you are stuck or are experiencing an error, [open an issue](https://github.com/Zer0-Official/Simpl-Py/issues/new?assignees=Zer0-Official&labels=tutorial&template=tutorial_help.md&title=Problem+with...)
 
 ***
 
