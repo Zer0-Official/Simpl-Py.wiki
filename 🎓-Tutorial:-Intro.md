@@ -9,5 +9,5 @@ Each lesson will be separated into sections as displayed here. There will always
 
 ***
 
-| [<previous<](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial%3A-Intro)  |  [-home-](https://github.com/Zer0-Official/Simpl-Py/wiki/Tutorial-Home)  |  [>next>](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Installation-and-Setup) |
+| [<previous<](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial%3A-Intro)  |  [-home-](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Home)  |  [>next>](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Installation-and-Setup) |
 | - | - | - |
