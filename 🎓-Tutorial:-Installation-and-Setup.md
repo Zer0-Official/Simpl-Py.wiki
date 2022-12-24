@@ -42,5 +42,5 @@ This is where we will be programming in Simpl-Py throughout the tutorial.
 
 ***
 
-| <previous<  |  -home-  |  >next> |
+| [<previous<](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Intro)  |  [-home-](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Home)  |  >next> |
 | -- | -- | -- |
