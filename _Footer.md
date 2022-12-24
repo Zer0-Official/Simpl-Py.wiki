@@ -1,2 +1,2 @@
-| *Quick Links:* | Quick Start Guide | [Simpl-Py Tutorial](https://github.com/Zer0-Official/Simpl-Py/wiki/Tutorial-Home) | Library Reference | [What is Simpl-Py](https://github.com/Zer0-Official/Simpl-Py/wiki#simpl-py--simple-pie) |
+| *Quick Links:* | Quick Start Guide | [Simpl-Py Tutorial](https://github.com/Zer0-Official/Simpl-Py/wiki/Tutorial-Home) | [Library Reference](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%93%84-Library-Reference) | [What is Simpl-Py](https://github.com/Zer0-Official/Simpl-Py/wiki#simpl-py--simple-pie) |
 | -- | -- | -- | -- | -- |
