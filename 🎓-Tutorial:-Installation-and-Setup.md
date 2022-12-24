@@ -1,4 +1,4 @@
-1. [Do you have Python?](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Installation-and-Setup#1-Do-you-have-python?)
+1. [Do you have Python?](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Installation-and-Setup#1-do-you-have-python-i-already-have-it)
 2. [Install Simpl-Py](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Installation-and-Setup#2-Install-Simpl-Py)
 
 ## 1. Do you have Python? [(I already have it)](https://github.com/Zer0-Official/Simpl-Py/wiki/%F0%9F%8E%93-Tutorial:-Installation-and-Setup#2-install-simpl-py)
